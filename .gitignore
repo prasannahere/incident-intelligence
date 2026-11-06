@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# etcs (directory, its contents, and an etcs file)
+etcs/
+etcs
