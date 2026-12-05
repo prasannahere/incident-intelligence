@@ -225,7 +225,8 @@ __marimo__/
 # Local datasets and runtime state (Developer Guide §2.3)
 /data/
 /var/
-/artifacts/
+/artifacts/*
+!/artifacts/.gitkeep
 
 # etcs (directory, its contents, and an etcs file)
 etcs/
