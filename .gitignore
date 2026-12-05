@@ -230,3 +230,6 @@ __marimo__/
 # etcs (directory, its contents, and an etcs file)
 etcs/
 etcs
+
+# Local incident-intelligence etcs workspace
+/incident-intelligence-etcs/
