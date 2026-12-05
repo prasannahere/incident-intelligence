@@ -10,8 +10,8 @@ When something goes wrong in a running system — a page becomes slow, a service
 
 ```mermaid
 flowchart LR
-    A["🔔 An alert goes off<br/><i>Checkout is slow!</i>"] --> B["🕵️ Incident Intelligence<br/>investigates"]
-    B --> C["📄 A clear report<br/><i>Most likely cause: payment service</i>"]
+    A["An alert goes off<br/><i>Checkout is slow!</i>"] --> B["Incident Intelligence<br/>investigates"]
+    B --> C["A clear report<br/><i>Most likely cause: payment service</i>"]
 ```
 
 ---
@@ -22,10 +22,10 @@ It repeats the same simple loop, day and night:
 
 ```mermaid
 flowchart TD
-    W["👀 Watch<br/>for new alerts"] --> Q["📥 Queue<br/>new incidents, skip duplicates"]
-    Q --> I["🔍 Investigate<br/>gather evidence and test ideas"]
-    I --> C["✅ Check<br/>every claim points to real evidence"]
-    C --> S["💾 Save<br/>the report"]
+    W["Watch<br/>for new alerts"] --> Q["Queue<br/>new incidents, skip duplicates"]
+    Q --> I["Investigate<br/>gather evidence and test ideas"]
+    I --> C["Check<br/>every claim points to real evidence"]
+    C --> S["Save<br/>the report"]
     S --> W
 ```
 
@@ -45,17 +45,17 @@ If the evidence isn't strong enough, it says so honestly instead of guessing.
 
 ```mermaid
 flowchart LR
-    M["📈 Measurements<br/>speed, errors, load"] --> E["🕵️ Engine"]
-    L["📝 Logs<br/>messages from the system"] --> E
-    T["🧵 Traces<br/>the path of each request"] --> E
-    E --> R["📄 Report<br/>likely cause, evidence, doubts"]
+    M["Measurements<br/>speed, errors, load"] --> E["Engine"]
+    L["Logs<br/>messages from the system"] --> E
+    T["Traces<br/>the path of each request"] --> E
+    E --> R["Report<br/>likely cause, evidence, doubts"]
 ```
 
 ---
 
 ## Promises it keeps
 
-| ✅ It does | ❌ It does not |
+| It does | It does not |
 |---|---|
 | Look and report | Change, restart or fix anything |
 | Run quietly in the background | Come with an app, website or chatbot |
@@ -68,15 +68,15 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    R["📚 Recorded incidents<br/>from a public research dataset"] --> E["🕵️ Engine"]
-    D["🛒 Live demo shop<br/>problems introduced on purpose"] --> E
-    E --> S["📊 Scored against the right answer<br/><i>which the engine never sees</i>"]
+    R["Recorded incidents<br/>from a public research dataset"] --> E["Engine"]
+    D["Live demo shop<br/>problems introduced on purpose"] --> E
+    E --> S["Scored against the right answer<br/><i>which the engine never sees</i>"]
 ```
 
 ---
 
 ## Project status
 
-🚧 **Early stage.** The design and plans are written; the engine itself is not built yet.
+**Early stage.** The design and plans are written; the engine itself is not built yet.
 
 Want to see how the pieces fit together? Read the [architecture overview](docs/c4_architecture.md).
